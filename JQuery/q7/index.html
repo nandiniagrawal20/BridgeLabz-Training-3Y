@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Courses</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            padding: 30px;
+        }
+
+        main {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .course {
+            padding: 20px;
+            margin: 15px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        input {
+            padding: 12px;
+            width: 80%;
+        }
+
+        .match {
+            background: yellow;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Online Courses</h1>
+</header>
+
+<main>
+
+    <section>
+        <input type="text" id="search" placeholder="Search courses...">
+        <button id="clear">Clear</button>
+        <p id="count"></p>
+    </section>
+
+    <section id="courseList">
+
+        <article class="course">
+            <h2>Java Programming</h2>
+            <p>Learn Java programming from beginner to advanced.</p>
+        </article>
+
+        <article class="course">
+            <h2>Python Programming</h2>
+            <p>Learn Python and build practical applications.</p>
+        </article>
+
+        <article class="course">
+            <h2>Web Development</h2>
+            <p>Learn HTML, CSS and JavaScript.</p>
+        </article>
+
+        <article class="course">
+            <h2>Machine Learning</h2>
+            <p>Learn machine learning algorithms.</p>
+        </article>
+
+        <article class="course">
+            <h2>Database Management</h2>
+            <p>Learn SQL and database management.</p>
+        </article>
+
+    </section>
+
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Directory</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background: #f4f4f4;
+        }
+
+        main {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .department {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        .employee {
+            padding: 15px;
+            margin: 10px;
+            background: #e5e7eb;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .report {
+            margin-left: 30px;
+        }
+
+        .contact {
+            display: none;
+            color: green;
+        }
+
+        .highlight {
+            background: #fef08a;
+        }
+
+        .departmentHighlight {
+            background: #bfdbfe;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Team Members Directory</h1>
+</header>
+
+<main>
+
+    <section class="department">
+
+        <h2 class="deptTitle">Development Department</h2>
+
+        <div class="employee manager">
+            <h3>Rahul - Manager</h3>
+            <p class="contact">Email: rahul@example.com</p>
+        </div>
+
+        <div class="report">
+            <div class="employee">
+                <h3>Aman - Developer</h3>
+                <p class="contact">Email: aman@example.com</p>
+            </div>
+
+            <div class="employee">
+                <h3>Priya - Developer</h3>
+                <p class="contact">Email: priya@example.com</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="department">
+
+        <h2 class="deptTitle">Marketing Department</h2>
+
+        <div class="employee manager">
+            <h3>Neha - Manager</h3>
+            <p class="contact">Email: neha@example.com</p>
+        </div>
+
+        <div class="report">
+            <div class="employee">
+                <h3>Riya - Designer</h3>
+                <p class="contact">Email: riya@example.com</p>
+            </div>
+
+            <div class="employee">
+                <h3>Arjun - Marketing</h3>
+                <p class="contact">Email: arjun@example.com</p>
+            </div>
+        </div>
+
+    </section>
+
+    <button id="randomEmployee">Select Random Employee</button>
+    <button id="collapseTeam">Collapse / Expand Team</button>
+
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

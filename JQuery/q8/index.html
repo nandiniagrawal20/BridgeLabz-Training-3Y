@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Blog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 30px;
+        }
+
+        main {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .post {
+            background: white;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 8px;
+        }
+
+        .highlight {
+            background: #fef08a;
+        }
+
+        button {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        .tag {
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Blog Management</h1>
+</header>
+
+<main>
+
+    <section id="blogList">
+
+        <article class="post">
+            <h2>Introduction to Java</h2>
+            <p>Java is a powerful programming language.</p>
+        </article>
+
+        <article class="post">
+            <h2>Learning JavaScript</h2>
+            <p>JavaScript helps create interactive websites.</p>
+        </article>
+
+        <article class="post">
+            <h2>CSS Basics</h2>
+            <p>CSS styles HTML webpages.</p>
+        </article>
+
+        <article class="post">
+            <h2>HTML Guide</h2>
+            <p>HTML structures webpages.</p>
+        </article>
+
+        <article class="post">
+            <h2>Database Tutorial</h2>
+            <p>Databases store information.</p>
+        </article>
+
+    </section>
+
+    <section>
+        <button id="addPost">Add New Post</button>
+        <button id="featured">Prepend Featured Post</button>
+        <button id="removePost">Remove Last Post</button>
+        <button id="addTag">Add Tag</button>
+        <button id="highlight">Highlight Java Posts</button>
+    </section>
+
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
